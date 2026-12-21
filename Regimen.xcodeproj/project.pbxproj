@@ -1,0 +1,391 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000002 /* DesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001 /* DesignTokens.swift */; };
+		A10000000000000000000006 /* SupplementBottle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000005 /* SupplementBottle.swift */; };
+		A10000000000000000000008 /* RegimenApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007 /* RegimenApp.swift */; };
+		A1000000000000000000000A /* LabelOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009 /* LabelOCRService.swift */; };
+		A1000000000000000000000C /* StackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B /* StackController.swift */; };
+		A1000000000000000000000E /* CleanerFitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D /* CleanerFitsView.swift */; };
+		A10000000000000000000040 /* LabelScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F /* LabelScanView.swift */; };
+		A10000000000000000000012 /* ManualAddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* ManualAddView.swift */; };
+		A10000000000000000000014 /* RegimenComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* RegimenComponents.swift */; };
+		A10000000000000000000016 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015 /* RootView.swift */; };
+		A10000000000000000000018 /* ScannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017 /* ScannerView.swift */; };
+		A1000000000000000000001A /* SearchByNameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019 /* SearchByNameView.swift */; };
+		A1000000000000000000001C /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001B /* SettingsSheet.swift */; };
+		A1000000000000000000001E /* StackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D /* StackView.swift */; };
+		A10000000000000000000020 /* SupplementDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001F /* SupplementDetailView.swift */; };
+		A10000000000000000000022 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021 /* TodayView.swift */; };
+		A10000000000000000000024 /* VerdictSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023 /* VerdictSheetView.swift */; };
+		A10000000000000000000026 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025 /* Assets.xcassets */; };
+		A1000000000000000000002B /* RegimenCore in Frameworks */ = {isa = PBXBuildFile; productRef = A1000000000000000000002A /* RegimenCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000001 /* DesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignTokens.swift; sourceTree = "<group>"; };
+		A10000000000000000000005 /* SupplementBottle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplementBottle.swift; sourceTree = "<group>"; };
+		A10000000000000000000007 /* RegimenApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegimenApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000009 /* LabelOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelOCRService.swift; sourceTree = "<group>"; };
+		A1000000000000000000000B /* StackController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StackController.swift; sourceTree = "<group>"; };
+		A1000000000000000000000D /* CleanerFitsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CleanerFitsView.swift; sourceTree = "<group>"; };
+		A1000000000000000000000F /* LabelScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LabelScanView.swift; sourceTree = "<group>"; };
+		A10000000000000000000011 /* ManualAddView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ManualAddView.swift; sourceTree = "<group>"; };
+		A10000000000000000000013 /* RegimenComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegimenComponents.swift; sourceTree = "<group>"; };
+		A10000000000000000000015 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A10000000000000000000017 /* ScannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerView.swift; sourceTree = "<group>"; };
+		A10000000000000000000019 /* SearchByNameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchByNameView.swift; sourceTree = "<group>"; };
+		A1000000000000000000001B /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheet.swift; sourceTree = "<group>"; };
+		A1000000000000000000001D /* StackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StackView.swift; sourceTree = "<group>"; };
+		A1000000000000000000001F /* SupplementDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupplementDetailView.swift; sourceTree = "<group>"; };
+		A10000000000000000000021 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		A10000000000000000000023 /* VerdictSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerdictSheetView.swift; sourceTree = "<group>"; };
+		A10000000000000000000025 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000027 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A10000000000000000000028 /* Regimen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Regimen.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A1000000000000000000002D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000000000000000000002B /* RegimenCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000030 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000031 /* Regimen */,
+				A10000000000000000000033 /* Packages */,
+				A10000000000000000000032 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000032 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000028 /* Regimen.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000033 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000031 /* Regimen */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000007 /* RegimenApp.swift */,
+				A1000000000000000000003A /* Design */,
+				A1000000000000000000003B /* Models */,
+				A1000000000000000000003C /* Services */,
+				A1000000000000000000003D /* Store */,
+				A1000000000000000000003E /* Views */,
+				A10000000000000000000025 /* Assets.xcassets */,
+				A10000000000000000000027 /* Info.plist */,
+			);
+			path = Regimen;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000003A /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000001 /* DesignTokens.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000003B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000005 /* SupplementBottle.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000003C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000009 /* LabelOCRService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000003D /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000B /* StackController.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		A1000000000000000000003E /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000D /* CleanerFitsView.swift */,
+				A1000000000000000000000F /* LabelScanView.swift */,
+				A10000000000000000000011 /* ManualAddView.swift */,
+				A10000000000000000000013 /* RegimenComponents.swift */,
+				A10000000000000000000015 /* RootView.swift */,
+				A10000000000000000000017 /* ScannerView.swift */,
+				A10000000000000000000019 /* SearchByNameView.swift */,
+				A1000000000000000000001B /* SettingsSheet.swift */,
+				A1000000000000000000001D /* StackView.swift */,
+				A1000000000000000000001F /* SupplementDetailView.swift */,
+				A10000000000000000000021 /* TodayView.swift */,
+				A10000000000000000000023 /* VerdictSheetView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000010 /* Regimen */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000039 /* Build configuration list for PBXNativeTarget "Regimen" */;
+			buildPhases = (
+				A1000000000000000000002C /* Sources */,
+				A1000000000000000000002D /* Frameworks */,
+				A1000000000000000000002E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Regimen;
+			packageProductDependencies = (
+				A1000000000000000000002A /* RegimenCore */,
+			);
+			productName = Regimen;
+			productReference = A10000000000000000000028 /* Regimen.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A1000000000000000000002F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000010 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000038 /* Build configuration list for PBXProject "Regimen" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A10000000000000000000030;
+			packageReferences = (
+				A10000000000000000000029 /* XCLocalSwiftPackageReference "Packages/RegimenCore" */,
+			);
+			productRefGroup = A10000000000000000000032 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000010 /* Regimen */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A1000000000000000000002E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000026 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A1000000000000000000002C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000002 /* DesignTokens.swift in Sources */,
+				A10000000000000000000006 /* SupplementBottle.swift in Sources */,
+				A10000000000000000000008 /* RegimenApp.swift in Sources */,
+				A1000000000000000000000A /* LabelOCRService.swift in Sources */,
+				A1000000000000000000000C /* StackController.swift in Sources */,
+				A1000000000000000000000E /* CleanerFitsView.swift in Sources */,
+				A10000000000000000000040 /* LabelScanView.swift in Sources */,
+				A10000000000000000000012 /* ManualAddView.swift in Sources */,
+				A10000000000000000000014 /* RegimenComponents.swift in Sources */,
+				A10000000000000000000016 /* RootView.swift in Sources */,
+				A10000000000000000000018 /* ScannerView.swift in Sources */,
+				A1000000000000000000001A /* SearchByNameView.swift in Sources */,
+				A1000000000000000000001C /* SettingsSheet.swift in Sources */,
+				A1000000000000000000001E /* StackView.swift in Sources */,
+				A10000000000000000000020 /* SupplementDetailView.swift in Sources */,
+				A10000000000000000000022 /* TodayView.swift in Sources */,
+				A10000000000000000000024 /* VerdictSheetView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+
+				ENABLE_TESTABILITY = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000035 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000036 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Regimen/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.regimen.Regimen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+
+			};
+			name = Debug;
+		};
+		A10000000000000000000037 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Regimen/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.regimen.Regimen;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000038 /* Build configuration list for PBXProject "Regimen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000034 /* Debug */,
+				A10000000000000000000035 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000039 /* Build configuration list for PBXNativeTarget "Regimen" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000036 /* Debug */,
+				A10000000000000000000037 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000029 /* XCLocalSwiftPackageReference "Packages/RegimenCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/RegimenCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A1000000000000000000002A /* RegimenCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000029 /* XCLocalSwiftPackageReference "Packages/RegimenCore" */;
+			productName = RegimenCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A1000000000000000000002F /* Project object */;
+}
